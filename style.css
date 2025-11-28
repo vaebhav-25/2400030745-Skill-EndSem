@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* Layout Wrapper */
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #2d3e50;
+    color: white;
+    min-height: 100vh;   /* FIXED */
+    padding: 20px;
+}
+
+.sidebar ul {
+    margin-top: 20px;
+}
+
+.sidebar li {
+    list-style: none;
+    padding: 10px 0;
+}
+
+/* Main Area */
+.main {
+    flex: 1;
+    background: #f4f4f4;
+}
+
+/* Top Bar */
+.topbar {
+    background: white;
+    padding: 15px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Cards Grid */
+.cards {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Activities */
+.activities {
+    margin: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Responsive for Mobile */
+@media(max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        min-height: fit-content;  /* REMOVE or replace */
+        /* Better replace with: */
+        min-height: fit-content;  /* FIX */
+    }
+}
